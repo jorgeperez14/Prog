@@ -837,3 +837,12 @@
 2026-12-01 12:09:45.262: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-01 12:09:45.262: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-01 12:10:28.746: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-01 12:13:15.729: [INFO] CurrentProfilePath: C:\Users\Jorge.Perez\Documents\GitHub\Prog\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-01 12:13:15.729: [INFO] Profiles total count: 1
+2026-12-01 12:13:15.729: [INFO] Profile: name=Perfil 1 path=C:\Users\Jorge.Perez\Documents\GitHub\Prog\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-01T12:09:48.298Z
+2026-12-01 12:13:15.729: [INFO] LastUsedProfileDir: C:\Users\Jorge.Perez\Documents\GitHub\Prog\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-01 12:13:15.729: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\Jorge.Perez\Documents\GitHub\Prog\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-01T12:09:48.298Z
+2026-12-01 12:13:15.729: [INFO] OnDoneLoading sync enabled: 0
+2026-12-01 12:13:15.729: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-01 12:13:15.729: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-01 12:13:15.729: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
