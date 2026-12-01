@@ -1,0 +1,9 @@
+package tipos;
+
+import java.util.List;
+
+public class Biblioteca {
+	public String name;
+	public List<Videojuego> videojuegos;
+	
+}

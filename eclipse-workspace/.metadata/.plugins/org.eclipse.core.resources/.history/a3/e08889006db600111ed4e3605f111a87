@@ -1,0 +1,14 @@
+package tema1Ejercicios;
+
+import java.util.Scanner;
+
+public class Ejercicio15 {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		Double IVA=(double) (21/100);
+		System.out.println("Introduce un precio.");
+		Double precio=sc.nextDouble();
+		Double precioIVA=precio*(1+IVA);
+		System.out.println("El precio con IVA es de "+ precioIVA+" euros.");
+		sc.close();
+}}

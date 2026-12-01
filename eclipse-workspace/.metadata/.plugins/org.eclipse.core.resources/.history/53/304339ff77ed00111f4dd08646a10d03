@@ -1,0 +1,119 @@
+package tipos;
+
+import java.time.LocalDate;
+import java.util.Objects;
+
+public class Videojuego {
+	private String nombre;
+	private Double precio;
+	private final Integer id;
+	private String genero;
+	private final LocalDate fechaLanzamiento;
+	private Double puntuacion;
+	private final Boolean multijugador;
+	private Integer duracionAprox;
+	private final String desarrolladora;
+
+	public Videojuego(String nombre, Double precio, Integer id, String genero, LocalDate fechaLanzamiento,
+			Double puntuacion, Boolean multijugador, Integer duracionAprox, String desarrolladora) {
+		if (nombre == null || nombre.isBlank() || desarrolladora == null || desarrolladora.isBlank() || genero == null
+				|| genero.isBlank()) {
+			throw new IllegalArgumentException("Datos obligatorios");
+		}
+		if (precio == null || id == null || id.equals(0)) {
+			throw new IllegalArgumentException("No tiene precio o ID");
+		}
+		if (multijugador == null) {
+			throw new IllegalArgumentException("Debe inlcuir su jugabilidad");
+		}
+		this.nombre = nombre;
+		this.precio = precio;
+		this.id = id;
+		this.genero = genero;
+		this.fechaLanzamiento = fechaLanzamiento;
+		setPuntuacion(puntuacion);
+		this.multijugador = multijugador;
+		setDuracionAprox(duracionAprox);
+		this.desarrolladora = desarrolladora;
+	}
+
+	public String getNombre() {
+		return nombre;
+	}
+
+	public void setNombre(String nombre) {
+		this.nombre = nombre;
+	}
+
+	public Double getPrecio() {
+		return precio;
+	}
+
+	public void setPrecio(Double precio) {
+		this.precio = precio;
+	}
+
+	public String getGenero() {
+		return genero;
+	}
+
+	public void setGenero(String genero) {
+		this.genero = genero;
+	}
+
+	public Double getPuntuacion() {
+		return puntuacion;
+	}
+
+	public void setPuntuacion(Double puntuacion) {
+		this.puntuacion = puntuacion;
+	}
+
+	public Integer getDuracionAprox() {
+		return duracionAprox;
+	}
+
+	public void setDuracionAprox(Integer duracionAprox) {
+		this.duracionAprox = duracionAprox;
+	}
+
+	public Integer getId() {
+		return id;
+	}
+
+	public LocalDate getFechaLanzamiento() {
+		return fechaLanzamiento;
+	}
+
+	public Boolean getMultijugador() {
+		return multijugador;
+	}
+
+	public String getDesarrolladora() {
+		return desarrolladora;
+	}
+
+	@Override
+	public int hashCode() {
+		return Objects.hash(desarrolladora, duracionAprox, fechaLanzamiento, genero, id, multijugador, nombre, precio,
+				puntuacion);
+	}
+
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj)
+			return true;
+		if (obj == null)
+			return false;
+		if (getClass() != obj.getClass())
+			return false;
+		Videojuego other = (Videojuego) obj;
+		return Objects.equals(desarrolladora, other.desarrolladora)
+				&& Objects.equals(duracionAprox, other.duracionAprox)
+				&& Objects.equals(fechaLanzamiento, other.fechaLanzamiento) && Objects.equals(genero, other.genero)
+				&& Objects.equals(id, other.id) && Objects.equals(multijugador, other.multijugador)
+				&& Objects.equals(nombre, other.nombre) && Objects.equals(precio, other.precio)
+				&& Objects.equals(puntuacion, other.puntuacion);
+	}
+
+}

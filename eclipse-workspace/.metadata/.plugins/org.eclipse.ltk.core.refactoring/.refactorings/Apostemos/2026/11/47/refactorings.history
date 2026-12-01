@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;tipos.Persona&apos; to &apos;Usuario&apos;&#x0D;&#x0A;- Original project: &apos;Apostemos&apos;&#x0D;&#x0A;- Original element: &apos;tipos.Persona&apos;&#x0D;&#x0A;- Renamed element: &apos;tipos.Usuario&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Persona&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;tipos{Persona.java[Persona" matchStrategy="1" name="Usuario" qualified="false" references="true" similarDeclarations="false" stamp="1794909955613" textual="false" version="1.0"/>
+</session>

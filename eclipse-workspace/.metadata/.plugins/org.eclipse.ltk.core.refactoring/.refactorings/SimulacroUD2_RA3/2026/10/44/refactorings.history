@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;precioFinal&apos; in &apos;ejercicios.Ejercicios.socioEdad(...)&apos; to &apos;descuento&apos;&#x0D;&#x0A;- Original project: &apos;SimulacroUD2_RA3&apos;&#x0D;&#x0A;- Original element: &apos;ejercicios.Ejercicios.socioEdad(Integer, Boolean, Integer).precioFinal&apos;&#x0D;&#x0A;- Renamed element: &apos;precioFinal&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;precioFinal&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src&lt;ejercicios{Ejercicios.java[Ejercicios~socioEdad~QInteger;~QBoolean;~QInteger;@precioFinal!733!756!741!751!QInteger;!0!false" name="descuento" references="true" stamp="1793361153255" version="1.0"/>
+</session>
